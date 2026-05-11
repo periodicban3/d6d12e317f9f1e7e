@@ -1,0 +1,5 @@
+Video URL:
+https://periodicban3.github.io/player/?list=https://raw.githubusercontent.com/periodicban3/d6d12e317f9f1e7e/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://periodicban3.github.io/player/?list=https://raw.githubusercontent.com/periodicban3/d6d12e317f9f1e7e/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
